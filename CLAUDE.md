@@ -22,6 +22,7 @@ Ao criar novos arquivos importantes (templates, propostas, código de clientes),
 4. **Manter memória.md atualizado:** toda nova regra, definição ou princípio de trabalho entra lá, com uma linha no "Histórico de alterações".
 5. **Commits no GitHub:** sempre que uma nova funcionalidade for criada (ou uma regra/arquivo importante mudar), fazer um commit com mensagem clara em português e enviar (`git push`) para o repositório no GitHub.
 6. **CLAUDE.md enxuto:** no máximo 200 linhas. Conteúdo longo vai para um arquivo próprio, referenciado na tabela acima.
+7. **Handoff por contexto (hook global em `~/.claude/hooks/context_handoff.py`):** aos 150k tokens, criar/atualizar `status.md` na pasta do projeto. Aos 200k, não iniciar nada novo, terminar o pendente, atualizar `status.md` e pedir uma nova conversa. Ao abrir uma conversa nova, o `status.md` é carregado automaticamente.
 
 ## Git
 

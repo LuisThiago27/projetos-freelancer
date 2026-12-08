@@ -2,7 +2,7 @@
 
 > Arquivo vivo. Sempre que houver novas alterações, regras, definições ou princípios que afetem a forma de trabalhar, este arquivo deve ser atualizado.
 
-Última atualização: 07/12/2026
+Última atualização: 08/12/2026
 
 ---
 
@@ -43,6 +43,7 @@ Estabelecimentos de **pet shop, banho e tosa** em **Valparaíso e região**.
 - Manter este arquivo (`memória.md`) atualizado sempre que surgir uma nova alteração, regra, definição ou princípio de trabalho.
 - Sempre que uma nova funcionalidade for criada, salvar como commit e enviar para o repositório no GitHub.
 - Regras e instruções para o Claude ficam no `CLAUDE.md` (máx. 200 linhas, referenciando outros arquivos quando necessário).
+- Handoff de contexto: aos 150k tokens o Claude cria o `status.md` da pasta; aos 200k termina o pendente, atualiza o `status.md` e pede nova conversa, que retoma a partir dele.
 
 ---
 
@@ -50,3 +51,4 @@ Estabelecimentos de **pet shop, banho e tosa** em **Valparaíso e região**.
 
 - **04/12/2026** — Criação do arquivo com nicho, serviços, preços, tom do pitch e regras.
 - **07/12/2026** — Regra de commit no GitHub a cada nova funcionalidade; criação do `CLAUDE.md`.
+- **08/12/2026** — Hook de handoff por contexto (150k/200k) com `status.md` por pasta.
