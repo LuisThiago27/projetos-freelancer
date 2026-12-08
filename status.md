@@ -15,11 +15,11 @@ Montar a base de trabalho do negócio de freelancer (pet shops, banho e tosa em 
 - Hook global de handoff: script `~/.claude/hooks/context_handoff.py`, ligado em `~/.claude/settings.json` (SessionStart startup|clear, UserPromptSubmit, PostToolUse). Testado com dados simulados e já disparou nesta conversa.
 
 ## Em andamento
-Nada. O último pedido (hook de handoff) foi concluído.
+Pedido novo, ainda não iniciado (chegou depois do limite de 200k): instalar o Claude Code via SSH no servidor da Hostinger. O comando `curl -fsSL <https://claude.ai/install.sh> | bash` não funcionou. Os `< >` em volta da URL provavelmente vieram junto ao copiar e quebram o comando.
 
 ## Próximos passos
 1. Confirmar com o usuário que, nesta conversa nova, o `status.md` foi carregado automaticamente. Isso valida o hook na prática.
-2. Aguardar o próximo pedido do usuário.
+2. Ajudar com a instalação na Hostinger. Pedir a mensagem de erro exata e o tipo de plano: hospedagem compartilhada pode não permitir o instalador; VPS deve permitir. Sugerir primeiro o comando sem `< >`: `curl -fsSL https://claude.ai/install.sh | bash`.
 
 ## Decisões e regras combinadas
 - Nada vai para um cliente sem a revisão do Luis. Nunca inventar dados de pet shop.
